@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Page</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Josefin+Sans:wght@100;200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <!-- Bootstrap css -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- main css -->
+    <link rel="stylesheet" href="./assets/css/main.css" />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="main-div">
+      <!-- Header -->
+      <header id="header" class="header sticky-top">
+        <!-- Topbar -->
+        <div class="topbar d-md-flex text-light py-2 dark-background">
+          <div
+            class="container d-flex align-items-center justify-content-center justify-content-md-between"
+          >
+            <!-- Contact Info -->
+            <div
+              class="contact-info d-flex align-items-center"
+              style="font-size: 13px"
+            >
+              <i class="bi bi-envelope me-2"></i>
+              <a
+                href="mailto:contact@example.com"
+                class="text-light text-decoration-none"
+              >
+                contact@example.com
+              </a>
+
+              <i class="bi bi-phone ms-4 me-2"></i>
+              <span class="text-light">+1 5589 55488 55</span>
+            </div>
+
+            <!-- Social Links -->
+            <div
+              class="d-none d-sm-flex social-links d-flex align-items-center"
+            >
+              <a href="#" class="me-4"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" class="me-4"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="me-4"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <!-- Navbar -->
+        <nav class="navbar navbar-dark py-2 navbar-expand-xl">
+          <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+              <h1 class="h4 mb-0 fs-2 fw-bold">Grandoria</h1>
+            </a>
+
+            <!-- Mobile toggle -->
+            <button
+              class="navbar-toggler collapsed custom-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNavDropdown"
+              aria-controls="navbarNavDropdown"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="toggler-icon"></span>
+              <span class="toggler-icon"></span>
+              <span class="toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item me-3">
+                  <a class="nav-link active" href="./index.html">Home</a>
+                </li>
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./about.html">About</a>
+                </li>
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./room.html">Rooms</a>
+                </li>
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./amenties.html">Amenities</a>
+                </li>
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./location.html">Location</a>
+                </li>
+
+                <!-- Pages Dropdown -->
+                <li class="nav-item dropdown me-3">
+                  <a
+                    class="nav-link dropdown-toggle"
+                    href="#"
+                    id="pagesDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Pages
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                    <li>
+                      <a class="dropdown-item" href="./roomdetails.html"
+                        >Room Details</a
+                      >
+                    </li>
+                    <li><a class="dropdown-item" href="#">Restaurant</a></li>
+                    <li><a class="dropdown-item" href="#">Offers</a></li>
+                    <li><a class="dropdown-item" href="#">Events</a></li>
+                    <li><a class="dropdown-item" href="#">Gallery</a></li>
+                    <li><a class="dropdown-item" href="#">Booking</a></li>
+                    <li><a class="dropdown-item" href="#">Terms Page</a></li>
+                    <li><a class="dropdown-item" href="#">Privacy Page</a></li>
+                    <li><a class="dropdown-item" href="#">404 Page</a></li>
+                    <li><a class="dropdown-item" href="#">Starter Page</a></li>
+                  </ul>
+                </li>
+
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./contact.html">Contact</a>
+                </li>
+
+                <!-- Language Dropdown -->
+                <li class="nav-item dropdown">
+                  <a
+                    href="#english"
+                    class="nav-link dropdown-toggle d-flex align-items-center"
+                    id="langDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    <svg
+                      class="icon me-2"
+                      viewBox="0 0 16 16"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="14"
+                      height="14"
+                      fill="#d3d3d3"
+                    >
+                      <g id="SVGRepo_iconCarrier">
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M4 0H6V2H10V4H8.86807C8.57073 5.66996 7.78574 7.17117 6.6656 8.35112C7.46567 8.73941 8.35737 8.96842 9.29948 8.99697L10.2735 6H12.7265L15.9765 16H13.8735L13.2235 14H9.77647L9.12647 16H7.0235L8.66176 10.9592C7.32639 10.8285 6.08165 10.3888 4.99999 9.71246C3.69496 10.5284 2.15255 11 0.5 11H0V9H0.5C1.5161 9 2.47775 8.76685 3.33437 8.35112C2.68381 7.66582 2.14629 6.87215 1.75171 6H4.02179C4.30023 6.43491 4.62904 6.83446 4.99999 7.19044C5.88743 6.33881 6.53369 5.23777 6.82607 4H0V2H4V0ZM12.5735 12L11.5 8.69688L10.4265 12H12.5735Z"
+                        ></path>
+                      </g>
+                    </svg>
+                    English
+                  </a>
+
+                  <ul class="dropdown-menu" aria-labelledby="langDropdown">
+                    <li><a class="dropdown-item" href="#french">French</a></li>
+                    <li>
+                      <a class="dropdown-item" href="#deutsch">Deutsch</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#spanish">Spanish</a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <!-- Page Title -->
+      <div class="page-header">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <h3 class="fw-bold mb-0">Contact Me</h3>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item">
+                <a class="text-decoration-none text-muted" href="./index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="breadcrumb-item active" aria-current="page">
+                Contact Us
+              </li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <!-- End Page Title -->
+      <section class="contact-section py-5 mt-5">
+        <div class="col-lg-12 order-1 order-lg-2 mb-4 mb-lg-0">
+          <div
+            class="position-relative overflow-hidden rounded-4 shadow"
+            id="map-container"
+          >
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d48389.78314118045!2d-87.623177!3d41.881832!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown%20Conference%20Center!5e0!3m2!1sen!2sus!4v1676961268712!5m2!1sen!2sus"
+              class="w-100 h-100 border-0"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+        <div
+          class="room-addons mb-4 mt-5"
+          style="padding: 0 75px"
+          id="contact-px"
+        >
+          <div class="row g-4">
+            <!-- 1 -->
+            <div class="col-lg-6 col-md-6">
+              <div
+                class="transport-card rounded-3 h-100 p-4"
+                style="
+                  background-color: color-mix(
+                    in srgb,
+                    var(--accent-color),
+                    transparent 92%
+                  );
+                "
+              >
+                <div
+                  class="d-flex flex-column flex-lg-row align-items-center text-md-center text-lg-start gap-3"
+                >
+                  <div
+                    class="transport-icon-box d-flex align-items-center justify-content-center rounded-4 fs-3 mb-md-4 mb-4";
+                    style="
+                      height: 60px;
+                      width: 60px;
+                      background-color: #2f5d50;
+                      color: white;
+                    "
+                  >
+                    <i class="bi bi-geo-alt"></i>
+                  </div>
+                  <div class="text-center text-lg-start">
+                    <h5 class="fw-semibold text-dark">Location</h5>
+                    <p class="text-secondary mb-0">
+                      482 Pine Street, Seattle, Washington 98101
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="col-lg-6 col-md-6">
+              <div
+                class="transport-card rounded-3 h-100 p-4"
+                style="
+                  background-color: color-mix(
+                    in srgb,
+                    var(--accent-color),
+                    transparent 92%
+                  );
+                "
+              >
+                <div
+                 class="d-flex flex-column flex-lg-row align-items-center text-md-center text-lg-start gap-3"
+                >
+                  <div
+                   class="transport-icon-box d-flex align-items-center justify-content-center rounded-4 fs-3 mb-md-4 mb-4";
+                    style="
+                      height: 60px;
+                      width: 60px;
+                      background-color: #2f5d50;
+                      color: white;
+                    "
+                  >
+                    <i class="bi bi-telephone"></i>
+                  </div>
+                  <div class="text-center text-lg-start">
+                    <h5 class="fw-semibold text-dark">Phone & Email</h5>
+                    <p class="text-secondary d-flex flex-column mb-0">
+                      <span class="mb-2">+1 (206) 555-0192</span>
+                      <span>connect@example.com</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+          <!-- Contact Form -->
+        <div class="row justify-content-center mt-5 mb-5" style="padding: 0 80px;" id="form-px">
+          <div class="contact col-lg-10 shadow rounded-3">
+            <div class="contact-form-wrapper p-1 py-4 p-lg-4 py-lg-4">
+              <h2 class="text-center mb-4">Send a Message</h2>
+
+              <form action="forms/contact.php" method="post" class="php-email-form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input type="text" class="form-control" name="name" placeholder="Your Name" required="">
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <input type="email" class="form-control" name="email" placeholder="Email Address" required="">
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-group">
+                      <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-group">
+                      <textarea class="form-control" name="message" placeholder="Your Message" rows="6" required=""></textarea>
+                    </div>
+                  </div>
+
+                  <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-custom-primary rounded-2" 
+                    style="padding: 12px 30px;">SEND MESSAGE</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer
+        id="footer"
+        class="footer position-relative"
+        style="background-color: #2f5d50"
+      >
+        <!-- Top -->
+        <div class="footer-top bg-secondary bg-opacity-10 pt-5 pb-4">
+          <div class="container">
+            <div class="row gy-4">
+              <!-- About -->
+              <div class="col-lg-4 col-md-6">
+                <a
+                  href="index.html"
+                  class="d-flex align-items-center mb-3 text-decoration-none"
+                >
+                  <span class="h4 fw-bold text-white">Grandoria</span>
+                </a>
+                <div class="small text-light">
+                  <p class="mb-1">A108 Adam Street</p>
+                  <p class="mb-1">New York, NY 535022</p>
+                  <p class="mt-3 mb-1">
+                    <strong>Phone:</strong>
+                    <a
+                      class="text-decoration-none text-light"
+                      href="tel:+155895548855"
+                      >+1 5589 55488 55</a
+                    >
+                  </p>
+                  <p class="mb-0">
+                    <strong>Email:</strong>
+                    <a
+                      class="text-decoration-none text-light"
+                      href="mailto:info@example.com"
+                      >info@example.com</a
+                    >
+                  </p>
+                </div>
+              </div>
+
+              <!-- Useful Links -->
+              <div class="col-lg-2 col-md-3">
+                <h6 class="fw-semibold position-relative pb-2 mb-3 text-light">
+                  Useful Links
+                </h6>
+                <ul class="list-unstyled small">
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Home</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >About us</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Services</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Terms of service</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Privacy policy</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Our Services -->
+              <div class="col-lg-2 col-md-3">
+                <h6 class="fw-semibold position-relative pb-2 mb-3 text-light">
+                  Our Services
+                </h6>
+                <ul class="list-unstyled small">
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Web Design</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Web Development</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Product Management</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Marketing</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Graphic Design</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Extra Links -->
+              <div class="col-lg-2 col-md-3">
+                <h6 class="fw-semibold position-relative pb-2 mb-3 text-light">
+                  Hic solutasetp
+                </h6>
+                <ul class="list-unstyled small">
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Molestiae accusamus iure</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Excepturi dignissimos</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Suscipit distinctio</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Dilecta</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Sit quas consectetur</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Nobis Illum -->
+              <div class="col-lg-2 col-md-3">
+                <h6 class="fw-semibold position-relative pb-2 mb-4 text-light">
+                  Nobis illum
+                </h6>
+                <ul class="list-unstyled small">
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Ipsam</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Laudantium dolorum</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Dinera</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Trodelas</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Flexo</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="copyright py-4 border-top border-light border-opacity-10">
+          <div
+            class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center"
+          >
+            <div
+              class="d-flex flex-column align-items-center align-items-lg-start mb-3 mb-lg-0 fs-6"
+            >
+              <div class="smal text-light">
+                © Copyright <strong><span>MyWebsite</span></strong
+                >. All Rights Reserved
+              </div>
+              <div class="credits small text-light">
+                Designed by
+                <a
+                  href="https://bootstrapmade.com/"
+                  class="text-decoration-none text-light"
+                  >Faisal Ameen</a
+                >
+              </div>
+            </div>
+
+            <div class="social-links order-first order-lg-last mb-3 mb-lg-0">
+              <a
+                href="#"
+                class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10 me-2"
+                style="width: 36px; height: 36px; color: #2f5d50"
+                ><i class="bi bi-twitter-x"></i
+              ></a>
+              <a
+                href="#"
+                class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10 me-2"
+                style="width: 36px; height: 36px; color: #2f5d50"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a
+                href="#"
+                class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10 me-2"
+                style="width: 36px; height: 36px; color: #2f5d50"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a
+                href="#"
+                class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10"
+                style="width: 36px; height: 36px; color: #2f5d50"
+                ><i class="bi bi-linkedin"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="./assets/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  </body>
+</html>

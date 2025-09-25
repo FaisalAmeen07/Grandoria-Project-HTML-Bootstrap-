@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amenties</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Josefin+Sans:wght@100;200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <!-- Bootstrap css -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- main css -->
+    <link rel="stylesheet" href="./assets/css/main.css" />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="main-div">
+      <!-- Header -->
+      <header id="header" class="header sticky-top">
+        <!-- Topbar -->
+        <div class="topbar d-md-flex text-light py-2 dark-background">
+          <div
+            class="container d-flex align-items-center justify-content-center justify-content-md-between"
+          >
+            <!-- Contact Info -->
+            <div
+              class="contact-info d-flex align-items-center"
+              style="font-size: 13px"
+            >
+              <i class="bi bi-envelope me-2"></i>
+              <a
+                href="mailto:contact@example.com"
+                class="text-light text-decoration-none"
+              >
+                contact@example.com
+              </a>
+
+              <i class="bi bi-phone ms-4 me-2"></i>
+              <span class="text-light">+1 5589 55488 55</span>
+            </div>
+
+            <!-- Social Links -->
+            <div
+              class="d-none d-sm-flex social-links d-flex align-items-center"
+            >
+              <a href="#" class="me-4"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" class="me-4"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="me-4"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <!-- Navbar -->
+        <nav class="navbar navbar-dark py-2 navbar-expand-xl">
+          <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+              <h1 class="h4 mb-0 fs-2 fw-bold">Grandoria</h1>
+            </a>
+
+            <!-- Mobile toggle -->
+            <button
+              class="navbar-toggler collapsed custom-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNavDropdown"
+              aria-controls="navbarNavDropdown"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="toggler-icon"></span>
+              <span class="toggler-icon"></span>
+              <span class="toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item me-3">
+                  <a class="nav-link active" href="./index.html">Home</a>
+                </li>
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./about.html">About</a>
+                </li>
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./room.html">Rooms</a>
+                </li>
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./amenties.html">Amenities</a>
+                </li>
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./location.html">Location</a>
+                </li>
+
+                <!-- Pages Dropdown -->
+                <li class="nav-item dropdown me-3">
+                  <a
+                    class="nav-link dropdown-toggle"
+                    href="#"
+                    id="pagesDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    Pages
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                    <li><a class="dropdown-item" href="./roomdetails.html">Room Details</a></li>
+                    <li><a class="dropdown-item" href="#">Restaurant</a></li>
+                    <li><a class="dropdown-item" href="#">Offers</a></li>
+                    <li><a class="dropdown-item" href="#">Events</a></li>
+                    <li><a class="dropdown-item" href="#">Gallery</a></li>
+                    <li><a class="dropdown-item" href="#">Booking</a></li>
+                    <li><a class="dropdown-item" href="#">Terms Page</a></li>
+                    <li><a class="dropdown-item" href="#">Privacy Page</a></li>
+                    <li><a class="dropdown-item" href="#">404 Page</a></li>
+                    <li><a class="dropdown-item" href="#">Starter Page</a></li>
+                  </ul>
+                </li>
+
+                <li class="nav-item me-3">
+                  <a class="nav-link" href="./contact.html">Contact</a>
+                </li>
+
+                <!-- Language Dropdown -->
+                <li class="nav-item dropdown">
+                  <a
+                    href="#english"
+                    class="nav-link dropdown-toggle d-flex align-items-center"
+                    id="langDropdown"
+                    role="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    <svg
+                      class="icon me-2"
+                      viewBox="0 0 16 16"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="14"
+                      height="14"
+                      fill="#d3d3d3"
+                    >
+                      <g id="SVGRepo_iconCarrier">
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M4 0H6V2H10V4H8.86807C8.57073 5.66996 7.78574 7.17117 6.6656 8.35112C7.46567 8.73941 8.35737 8.96842 9.29948 8.99697L10.2735 6H12.7265L15.9765 16H13.8735L13.2235 14H9.77647L9.12647 16H7.0235L8.66176 10.9592C7.32639 10.8285 6.08165 10.3888 4.99999 9.71246C3.69496 10.5284 2.15255 11 0.5 11H0V9H0.5C1.5161 9 2.47775 8.76685 3.33437 8.35112C2.68381 7.66582 2.14629 6.87215 1.75171 6H4.02179C4.30023 6.43491 4.62904 6.83446 4.99999 7.19044C5.88743 6.33881 6.53369 5.23777 6.82607 4H0V2H4V0ZM12.5735 12L11.5 8.69688L10.4265 12H12.5735Z"
+                        ></path>
+                      </g>
+                    </svg>
+                    English
+                  </a>
+
+                  <ul class="dropdown-menu" aria-labelledby="langDropdown">
+                    <li><a class="dropdown-item" href="#french">French</a></li>
+                    <li>
+                      <a class="dropdown-item" href="#deutsch">Deutsch</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#spanish">Spanish</a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <!-- Page Title -->
+      <div class="page-header">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <h3 class="fw-bold mb-0">Amenties</h3>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item">
+                <a class="text-decoration-none text-muted" href="./index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="breadcrumb-item active" aria-current="page">
+                Amenties
+              </li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+      <!-- End Page Title -->
+      <!-- Rooms 2 Section -->
+      <section id="rooms-2" class="rooms-2 section py-5">
+        <div class="container">
+          <div class="rooms-grid">
+            <div class="row g-4">
+              <!-- room 1 -->
+              <div class="col-12 col-lg-6 c-4">
+                <div class="card h-100 shadow-sm position-relative rounded-4">
+                  <div class="card-img-container room-card">
+                    <img
+                      src="./assets/images/amenities-1.webp"
+                      class="card-img-top"
+                      style="height: 240px"
+                      alt="Weekend Getaway"
+                    />
+                  </div>
+
+                  <div class="card-body p-4" style="font-size: 17px">
+                    <div
+                      class="room-header d-flex justify-content-between mb-2"
+                    >
+                      <h3 class="card-title fs-4 fw-bold">
+                        Infinity Pool & Sun Deck
+                      </h3>
+                    </div>
+                    <p class="card-text text-muted">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Sed do eiusmod tempor incididunt ut labore et dolore magna
+                      aliqua. Ut enim ad minim veniam, quis nostrud
+                      exercitation.
+                    </p>
+                    <p
+                      class="quick-stats fw-normal text-muted mb-0 d-flex flex-column"
+                      style="font-size: 17px"
+                    >
+                      <span class="me-2"
+                        ><i class="bi bi-clock me-2 mb-2"></i> Open 6 AM - 10
+                        PM</span
+                      >
+                      <span class="me-2"
+                        ><i class="bi bi-droplet me-2 mb-2"></i> Heated pool
+                        year-round</span
+                      >
+                      <span
+                        ><i class="bi bi-cup-hot me-2"></i> Poolside bar
+                        service</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- room 2 -->
+              <div class="col-12 col-lg-6 c-4">
+                <div class="card h-100 shadow-sm position-relative rounded-4">
+                  <div class="card-img-container room-card">
+                    <img
+                      src="./assets/images/amenities-2.webp"
+                      class="card-img-top"
+                      style="height: 240px"
+                      alt="Weekend Getaway"
+                    />
+                  </div>
+
+                  <div class="card-body p-4" style="font-size: 17px">
+                    <div
+                      class="room-header d-flex justify-content-between mb-2"
+                    >
+                      <h3 class="card-title fs-4 fw-bold">
+                        Luxury Spa & Wellness
+                      </h3>
+                    </div>
+                    <p class="card-text text-muted">
+                      Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                      laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                      irure dolor in reprehenderit in voluptate velit esse
+                      cillum.
+                    </p>
+                    <p
+                      class="quick-stats fw-normal text-muted mb-0 d-flex flex-column"
+                      style="font-size: 16px"
+                    >
+                      <span class="me-2 mb-2"
+                        ><i class="bi bi-calendar2-check me-2"></i> Book
+                        treatments online</span
+                      >
+                      <span class="me-2 mb-2"
+                        ><i class="bi bi-heart me-2"></i> Couples massage
+                        rooms</span
+                      >
+                      <span
+                        ><i class="bi bi-flower1 me-2"></i> Organic spa
+                        products</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- room 3 -->
+              <div class="col-12 col-lg-6 c-4">
+                <div class="card h-100 shadow-sm position-relative rounded-4">
+                  <div class="card-img-container room-card">
+                    <img
+                      src="./assets/images/dining-3.webp"
+                      class="card-img-top object-fit-cover"
+                      style="height: 240px"
+                      alt="Weekend Getaway"
+                    />
+                  </div>
+
+                  <div class="card-body p-4" style="font-size: 17px">
+                    <div
+                      class="room-header d-flex justify-content-between mb-2"
+                    >
+                      <h3 class="card-title fs-4 fw-bold">
+                        Signature Restaurant
+                      </h3>
+                    </div>
+                    <p class="card-text text-muted">
+                      Sed ut perspiciatis unde omnis iste natus error sit
+                      voluptatem accusantium doloremque laudantium, totam rem
+                      aperiam, eaque ipsa quae ab illo inventore veritatis.
+                    </p>
+                    <p
+                      class="quick-stats fw-normal text-muted mb-0 d-flex flex-column"
+                      style="font-size: 16px"
+                    >
+                      <span class="me-2 mb-2"
+                        ><i class="bi bi-award me-2"></i> Michelin-starred
+                        chef</span
+                      >
+                      <span class="me-2 mb-2"
+                        ><i class="bi bi-wine me-4"></i> Award-winning wine
+                        cellar</span
+                      >
+                      <span
+                        ><i class="bi bi-moon-stars me-2"></i> Open Tuesday -
+                        Sunday</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- room 4 -->
+              <div class="col-12 col-lg-6 c-4">
+                <div class="card h-100 shadow-sm position-relative rounded-4">
+                  <div class="card-img-container room-card">
+                    <img
+                      src="./assets/images/amenities-4.webp"
+                      class="card-img-top object-fit-cover"
+                      style="height: 240px"
+                      alt="Weekend Getaway"
+                    />
+                  </div>
+
+                  <div class="card-body p-4" style="font-size: 17px">
+                    <div
+                      class="room-header d-flex justify-content-between mb-2"
+                    >
+                      <h3 class="card-title fs-4 fw-bold">
+                        24/7 Fitness Center
+                      </h3>
+                    </div>
+                    <p class="card-text text-muted">
+                      At vero eos et accusamus et iusto odio dignissimos ducimus
+                      qui blanditiis praesentium voluptatum deleniti atque
+                      corrupti quos dolores et quas molestias excepturi.
+                    </p>
+                    <p
+                      class="quick-stats fw-normal text-muted mb-0 d-flex flex-column"
+                      style="font-size: 16px"
+                    >
+                      <span class="me-2 mb-2"
+                        ><i class="bi bi-lightning me-2"></i> State-of-the-art
+                        equipment</span
+                      >
+                      <span class="me-2 mb-2"
+                        ><i class="bi bi-person-check me-2"></i> Personal
+                        trainers available</span
+                      >
+                      <span
+                        ><i class="bi bi-shield-check me-2"></i> Complimentary
+                        towels</span
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- End Room Card -->
+            </div>
+            <div class="row mt-5">
+              <div class="col-12">
+                <div class="amenities-grid shadow p-5 rounded-4 bg-white">
+                  <h3 class="text-center mb-5 fs-2 fw-bold text-dark">
+                    Additional Hotel Services
+                  </h3>
+
+                  <div class="row g-5">
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                      <div class="service-item text-center">
+                        <div class="service-icon mx-auto mb-3">
+                          <i class="bi bi-wifi"></i>
+                        </div>
+                        <h4 class="fw-semibold text-dark fs-5">Free Wi-Fi</h4>
+                        <p class="text-secondary small mb-0 px-2">
+                          High-speed internet throughout the property
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                      <div class="service-item text-center">
+                        <div class="service-icon mx-auto mb-3">
+                          <i class="bi bi-car-front"></i>
+                        </div>
+                        <h4 class="fw-semibold text-dark fs-5">
+                          Valet Parking
+                        </h4>
+                        <p class="text-secondary small mb-0 px-2">
+                          Complimentary valet service for all guests
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                      <div class="service-item text-center">
+                        <div class="service-icon mx-auto mb-3">
+                          <i class="bi bi-airplane"></i>
+                        </div>
+                        <h4 class="fw-semibold text-dark fs-5">
+                          Airport Shuttle
+                        </h4>
+                        <p class="text-secondary small mb-0 px-2">
+                          Scheduled transfers to major airports
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                      <div class="service-item text-center">
+                        <div class="service-icon mx-auto mb-3">
+                          <i class="bi bi-headset"></i>
+                        </div>
+                        <h4 class="fw-semibold text-dark fs-5">Concierge</h4>
+                        <p class="text-secondary small mb-0 px-3">
+                          24/7 assistance for reservations and tours
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                      <div class="service-item text-center">
+                        <div class="service-icon mx-auto mb-3">
+                          <i class="bi bi-bell"></i>
+                        </div>
+                        <h4 class="fw-semibold text-dark fs-5">Room Service</h4>
+                        <p class="text-secondary small mb-0 px-3">
+                          Gourmet dining delivered to your room
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                      <div class="service-item text-center">
+                        <div class="service-icon mx-auto mb-3">
+                          <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4 class="fw-semibold text-dark fs-5">Safe Deposit</h4>
+                        <p class="text-secondary small mb-0 px-3">
+                          Secure storage for your valuables
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                      <div class="service-item text-center">
+                        <div class="service-icon mx-auto mb-3">
+                          <i class="bi bi-translate"></i>
+                        </div>
+                        <h4 class="fw-semibold text-dark fs-5">
+                          Multilingual Staff
+                        </h4>
+                        <p class="text-secondary small mb-0 px-3">
+                          Service in English, Spanish, French, and more
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-4 col-sm-6">
+                      <div class="service-item text-center">
+                        <div class="service-icon mx-auto mb-3">
+                          <i class="bi bi-heart-pulse"></i>
+                        </div>
+                        <h4 class="fw-semibold text-dark fs-5">Pet Friendly</h4>
+                        <p class="text-secondary small mb-0 px-3">
+                          Welcome amenities for your furry friends
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- /Rooms 2 Section -->
+
+      <footer
+        id="footer"
+        class="footer position-relative"
+        style="background-color: #2f5d50"
+      >
+        <!-- Top -->
+        <div class="footer-top bg-secondary bg-opacity-10 pt-5 pb-4">
+          <div class="container">
+            <div class="row gy-4">
+              <!-- About -->
+              <div class="col-lg-4 col-md-6">
+                <a
+                  href="index.html"
+                  class="d-flex align-items-center mb-3 text-decoration-none"
+                >
+                  <span class="h4 fw-bold text-white">Grandoria</span>
+                </a>
+                <div class="small text-light">
+                  <p class="mb-1">A108 Adam Street</p>
+                  <p class="mb-1">New York, NY 535022</p>
+                  <p class="mt-3 mb-1">
+                    <strong>Phone:</strong>
+                    <a
+                      class="text-decoration-none text-light"
+                      href="tel:+155895548855"
+                      >+1 5589 55488 55</a
+                    >
+                  </p>
+                  <p class="mb-0">
+                    <strong>Email:</strong>
+                    <a
+                      class="text-decoration-none text-light"
+                      href="mailto:info@example.com"
+                      >info@example.com</a
+                    >
+                  </p>
+                </div>
+              </div>
+
+              <!-- Useful Links -->
+              <div class="col-lg-2 col-md-3">
+                <h6 class="fw-semibold position-relative pb-2 mb-3 text-light">
+                  Useful Links
+                </h6>
+                <ul class="list-unstyled small">
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Home</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >About us</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Services</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Terms of service</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Privacy policy</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Our Services -->
+              <div class="col-lg-2 col-md-3">
+                <h6 class="fw-semibold position-relative pb-2 mb-3 text-light">
+                  Our Services
+                </h6>
+                <ul class="list-unstyled small">
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Web Design</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Web Development</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Product Management</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Marketing</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Graphic Design</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Extra Links -->
+              <div class="col-lg-2 col-md-3">
+                <h6 class="fw-semibold position-relative pb-2 mb-3 text-light">
+                  Hic solutasetp
+                </h6>
+                <ul class="list-unstyled small">
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Molestiae accusamus iure</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Excepturi dignissimos</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Suscipit distinctio</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Dilecta</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Sit quas consectetur</a
+                    >
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Nobis Illum -->
+              <div class="col-lg-2 col-md-3">
+                <h6 class="fw-semibold position-relative pb-2 mb-4 text-light">
+                  Nobis illum
+                </h6>
+                <ul class="list-unstyled small">
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Ipsam</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Laudantium dolorum</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Dinera</a
+                    >
+                  </li>
+                  <li class="mb-2">
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Trodelas</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="#"
+                      class="text-light text-opacity-75 text-decoration-none"
+                      >Flexo</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="copyright py-4 border-top border-light border-opacity-10">
+          <div
+            class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center"
+          >
+            <div
+              class="d-flex flex-column align-items-center align-items-lg-start mb-3 mb-lg-0 fs-6"
+            >
+              <div class="smal text-light">
+                © Copyright <strong><span>MyWebsite</span></strong
+                >. All Rights Reserved
+              </div>
+              <div class="credits small text-light">
+                Designed by
+                <a
+                  href="https://bootstrapmade.com/"
+                  class="text-decoration-none text-light"
+                  >Faisal Ameen</a
+                >
+              </div>
+            </div>
+
+            <div class="social-links order-first order-lg-last mb-3 mb-lg-0">
+              <a
+                href="#"
+                class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10 me-2"
+                style="width: 36px; height: 36px; color: #2f5d50"
+                ><i class="bi bi-twitter-x"></i
+              ></a>
+              <a
+                href="#"
+                class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10 me-2"
+                style="width: 36px; height: 36px; color: #2f5d50"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a
+                href="#"
+                class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10 me-2"
+                style="width: 36px; height: 36px; color: #2f5d50"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a
+                href="#"
+                class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10"
+                style="width: 36px; height: 36px; color: #2f5d50"
+                ><i class="bi bi-linkedin"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="./assets/js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  </body>
+</html>

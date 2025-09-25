@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rooms Details</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Josefin+Sans:wght@100;200;300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- Bootstrap css -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <!-- main css -->
+  <link rel="stylesheet" href="./assets/css/main.css" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="main-div">
+    <!-- Header -->
+    <header id="header" class="header sticky-top">
+      <!-- Topbar -->
+      <div class="topbar d-md-flex text-light py-2 dark-background">
+        <div class="container d-flex align-items-center justify-content-center justify-content-md-between">
+          <!-- Contact Info -->
+          <div class="contact-info d-flex align-items-center" style="font-size: 13px">
+            <i class="bi bi-envelope me-2"></i>
+            <a href="mailto:contact@example.com" class="text-light text-decoration-none">
+              contact@example.com
+            </a>
+
+            <i class="bi bi-phone ms-4 me-2"></i>
+            <span class="text-light">+1 5589 55488 55</span>
+          </div>
+
+          <!-- Social Links -->
+          <div class="d-none d-sm-flex social-links d-flex align-items-center">
+            <a href="#" class="me-4"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="me-4"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="me-4"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- Navbar -->
+      <nav class="navbar navbar-dark py-2 navbar-expand-xl">
+        <div class="container">
+          <!-- Logo -->
+          <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <h1 class="h4 mb-0 fs-2 fw-bold">Grandoria</h1>
+          </a>
+
+          <!-- Mobile toggle -->
+          <button class="navbar-toggler collapsed custom-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="toggler-icon"></span>
+            <span class="toggler-icon"></span>
+            <span class="toggler-icon"></span>
+          </button>
+
+          <!-- Menu -->
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item me-3">
+                <a class="nav-link active" href="./index.html">Home</a>
+              </li>
+              <li class="nav-item me-3">
+                <a class="nav-link" href="./about.html">About</a>
+              </li>
+              <li class="nav-item me-3">
+                <a class="nav-link" href="./room.html">Rooms</a>
+              </li>
+              <li class="nav-item me-3">
+                <a class="nav-link" href="./amenties.html">Amenities</a>
+              </li>
+              <li class="nav-item me-3">
+                <a class="nav-link" href="./location.html">Location</a>
+              </li>
+
+              <!-- Pages Dropdown -->
+              <li class="nav-item dropdown me-3">
+                <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Pages
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                  <li>
+                    <a class="dropdown-item" href="./roomdetails.html">Room Details</a>
+                  </li>
+                  <li><a class="dropdown-item" href="#">Restaurant</a></li>
+                  <li><a class="dropdown-item" href="#">Offers</a></li>
+                  <li><a class="dropdown-item" href="#">Events</a></li>
+                  <li><a class="dropdown-item" href="#">Gallery</a></li>
+                  <li><a class="dropdown-item" href="#">Booking</a></li>
+                  <li><a class="dropdown-item" href="#">Terms Page</a></li>
+                  <li><a class="dropdown-item" href="#">Privacy Page</a></li>
+                  <li><a class="dropdown-item" href="#">404 Page</a></li>
+                  <li><a class="dropdown-item" href="#">Starter Page</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item me-3">
+                <a class="nav-link" href="./contact.html">Contact</a>
+              </li>
+
+              <!-- Language Dropdown -->
+              <li class="nav-item dropdown">
+                <a href="#english" class="nav-link dropdown-toggle d-flex align-items-center" id="langDropdown"
+                  role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  <svg class="icon me-2" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                    fill="#d3d3d3">
+                    <g id="SVGRepo_iconCarrier">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M4 0H6V2H10V4H8.86807C8.57073 5.66996 7.78574 7.17117 6.6656 8.35112C7.46567 8.73941 8.35737 8.96842 9.29948 8.99697L10.2735 6H12.7265L15.9765 16H13.8735L13.2235 14H9.77647L9.12647 16H7.0235L8.66176 10.9592C7.32639 10.8285 6.08165 10.3888 4.99999 9.71246C3.69496 10.5284 2.15255 11 0.5 11H0V9H0.5C1.5161 9 2.47775 8.76685 3.33437 8.35112C2.68381 7.66582 2.14629 6.87215 1.75171 6H4.02179C4.30023 6.43491 4.62904 6.83446 4.99999 7.19044C5.88743 6.33881 6.53369 5.23777 6.82607 4H0V2H4V0ZM12.5735 12L11.5 8.69688L10.4265 12H12.5735Z">
+                      </path>
+                    </g>
+                  </svg>
+                  English
+                </a>
+
+                <ul class="dropdown-menu" aria-labelledby="langDropdown">
+                  <li><a class="dropdown-item" href="#french">French</a></li>
+                  <li>
+                    <a class="dropdown-item" href="#deutsch">Deutsch</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#spanish">Spanish</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Page Title -->
+    <div class="page-header">
+      <div class="container d-flex justify-content-between align-items-center">
+        <h3 class="fw-bold mb-0">Room Details</h3>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-0">
+            <li class="breadcrumb-item">
+              <a class="text-decoration-none text-muted" href="./index.html">Home</a>
+            </li>
+            <li class="breadcrumb-item active" aria-current="page">
+              Room Details
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+    <!-- End Page Title -->
+    <!-- Room Details Section -->
+    <section id="room-details" class="room-details section py-5">
+      <div class="container">
+        <!-- Room Header with Image and Basic Info -->
+        <div class="row align-items-center mb-5 g-5">
+          <div class="col-lg-7 position-relative">
+            <div class="room-header-image">
+              <img src="./assets/images/room-15.webp" alt="Deluxe Ocean View Suite" class="img-fluid rounded" />
+              <div class="room-badge rounded-4" style="
+                    position: absolute;
+                    top: 20px;
+                    left: 30px;
+                    background: #1e4d36;
+                    color: #fff;
+                    padding: 6px 16px;
+                    font-size: 0.9rem;
+                    font-weight: 500;
+                  ">
+                <span class="text-white">Premium Suite</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <!-- Rating -->
+            <div class="d-flex align-items-center mb-3">
+              <span class="rating-score me-2">4.8</span>
+              <div class="text-warning me-2 fs-5">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+              </div>
+              <span class="text-muted">(127 reviews)</span>
+            </div>
+
+            <!-- Title -->
+            <h1 class="fw-bold mb-3">Deluxe Ocean View Suite</h1>
+            <p class="text-muted mb-4" style="font-size: 17px">
+              Experience luxury with breathtaking ocean views and premium
+              amenities
+            </p>
+
+            <!-- Capacity -->
+            <div class="d-flex flex-wrap gap-3 mb-4 text-muted">
+              <span><i class="bi bi-people me-1"></i> Up to 4 guests</span>
+              <span><i class="bi bi-grid me-1"></i> 850 sq ft</span>
+              <span><i class="bi bi-bed me-1"></i> King bed + Sofa bed</span>
+            </div>
+
+            <!-- Price -->
+            <div class="mb-4">
+              <span class="price-amount">$395</span>
+              <span class="price-period text-muted">per night</span>
+            </div>
+
+            <!-- Button -->
+            <a href="booking.html" class="btn btn-custom-primary btn-lg">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Room Gallery -->
+        <div class="room-gallery">
+          <h3 class="mb-4">Room Gallery</h3>
+          <div class="row g-3">
+            <!-- Left big image -->
+            <div class="col-lg-8">
+              <img src="./assets/images/room-12.webp" alt="Main Room"
+                class="img-fluid rounded-4 shadow-sm w-100 h-100 object-fit-cover" />
+            </div>
+
+            <!-- Right side thumbnails -->
+            <div class="col-lg-4 d-grid gap-3">
+              <div class="row g-3">
+                <div class="col-6">
+                  <img src="./assets/images/room-8.webp" alt="Thumbnail 1"
+                    class="img-fluid rounded-3 object-fit-cover shadow-sm w-100 h-100" />
+                </div>
+                <div class="col-6">
+                  <img src="./assets/images/room-6.webp" alt="Thumbnail 2"
+                    class="img-fluid rounded-3 object-fit-cover shadow-sm w-100 h-100" />
+                </div>
+                <div class="col-6">
+                  <img src="./assets/images/room-18.webp" alt="Thumbnail 3"
+                    class="img-fluid rounded-3 object-fit-cover shadow-sm w-100 h-100" />
+                </div>
+                <div class="col-6">
+                  <img src="./assets/images/dining-4.webp" alt="Thumbnail 4"
+                    class="img-fluid rounded-3 object-fit-cover shadow-sm w-100 h-100" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Room Description -->
+        <div class="row g-4 align-items-start mb-4 mt-3">
+          <!-- Room Overview -->
+          <div class="col-lg-8">
+            <h2 class="mb-3">Room Overview</h2>
+            <p>
+              Indulge in the ultimate luxury experience with our Deluxe Ocean
+              View Suite. This spacious retreat features floor-to-ceiling
+              windows showcasing panoramic ocean vistas, creating a serene
+              atmosphere perfect for romantic getaways or family vacations.
+              The elegantly appointed living space seamlessly blends modern
+              comfort with coastal charm, featuring premium furnishings and
+              thoughtful design elements.
+            </p>
+            <p>
+              The suite includes a separate living area with comfortable
+              seating, a work desk for business travelers, and a private
+              balcony where you can enjoy your morning coffee while watching
+              the sunrise over the ocean. The bedroom features a plush
+              king-size bed with luxury linens, ensuring a restful night's
+              sleep, while the sofa bed in the living area provides additional
+              accommodation for up to two guests.
+            </p>
+          </div>
+
+          <!-- Testimonial Card -->
+          <div class="col-lg-4">
+            <div class="rounded-4 shadow-sm bg-white" style="border-left: #1e4d36 4px solid; padding: 30px">
+              <div class="d-flex flex-column gap-4 mb-3">
+                <div class="text-white rounded-circle me-3" style="
+                      background-color: #1e4d36;
+                      height: 60px;
+                      width: 60px;
+                      display: flex;
+                      justify-content: center;
+                      align-items: center;
+                    ">
+                  <i class="bi bi-star fs-4"></i>
+                </div>
+                <h5 class="mb-0 fw-bold">Premium Experience</h5>
+              </div>
+              <blockquote class="text-muted">
+                "The most beautiful suite we've ever stayed in. The ocean view
+                is absolutely breathtaking and the attention to detail is
+                remarkable."
+              </blockquote>
+              <small class="text-muted">- Sarah M., Verified Guest</small>
+            </div>
+          </div>
+        </div>
+        <!-- Amenities and Features -->
+        <div class="room-amenities mb-5">
+          <h3 class="section-subtitle mb-4">Room Amenities</h3>
+          <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4">
+              <div class="amenity-category">
+                <h5>Sleeping</h5>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> King size bed
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> Premium linens
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> Memory foam pillows
+                  </li>
+                  <li><i class="bi bi-check2"></i> Blackout curtains</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+              <div class="amenity-category">
+                <h5>Technology</h5>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> High-speed WiFi
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> 55" Smart TV
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> Bluetooth speakers
+                  </li>
+                  <li><i class="bi bi-check2"></i> USB charging ports</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+              <div class="amenity-category">
+                <h5>Comfort</h5>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> Climate control
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> Mini refrigerator
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> Coffee machine
+                  </li>
+                  <li><i class="bi bi-check2"></i> Safe deposit box</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+              <div class="amenity-category">
+                <h5>Bathroom</h5>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> Marble bathroom
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> Rain shower
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check2"></i> Luxury toiletries
+                  </li>
+                  <li><i class="bi bi-check2"></i> Heated floors</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabbed Information -->
+        <div class="room-tabs mb-5 p-2">
+          <ul class="nav nav-tabs mb-4" style="border: none" id="room-detailsRoomTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active rounded-2 me-2" style="
+                    background-color: #2f5d50;
+                    color: white;
+                    padding: 12px 24px;
+                    border: none;
+                    outline: none;
+                  " id="room-details-policies-tab" data-bs-toggle="tab" data-bs-target="#room-details-policies"
+                type="button" role="tab">
+                Policies
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link rounded-2 me-2" style="
+                    color: black;
+                    padding: 12px 24px;
+                    border: none;
+                    outline: none;
+                    font-weight: 500;
+                  " id="room-details-location-tab" data-bs-toggle="tab" data-bs-target="#room-details-location"
+                type="button" role="tab">
+                Location
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link rounded-2" style="
+                    color: black;
+                    padding: 12px 24px;
+                    border: none;
+                    outline: none;
+                    font-weight: 500;
+                  " id="room-details-services-tab" data-bs-toggle="tab" data-bs-target="#room-details-services"
+                type="button" role="tab">
+                Services
+              </button>
+            </li>
+          </ul>
+          <div class="tab-content" id="room-detailsRoomTabsContent">
+            <div class="tab-pane fade show active" id="room-details-policies" role="tabpanel">
+              <div class="tab-content-wrapper">
+                <div class="row shadow rounded-4" style="padding: 30px">
+                  <div class="col-md-4">
+                    <h6>Check-in / Check-out</h6>
+                    <p>Check-in: 3:00 PM<br />Check-out: 11:00 AM</p>
+                  </div>
+                  <div class="col-md-4">
+                    <h6>Cancellation</h6>
+                    <p>Free cancellation up to 24 hours before arrival</p>
+                  </div>
+                  <div class="col-md-4">
+                    <h6>Pets</h6>
+                    <p>Pet-friendly with additional fee</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="room-details-location" role="tabpanel">
+              <div class="tab-content-wrapper">
+                <div class="row shadow p-4 rounded-4">
+                  <div class="col-md-6">
+                    <h6>Nearby Attractions</h6>
+                    <ul>
+                      <li>Beach access - 2 minutes walk</li>
+                      <li>Marina District - 0.5 miles</li>
+                      <li>Historic Downtown - 1.2 miles</li>
+                      <li>Shopping Center - 0.8 miles</li>
+                    </ul>
+                  </div>
+                  <div class="col-md-6">
+                    <h6>Transportation</h6>
+                    <ul>
+                      <li>Airport shuttle available</li>
+                      <li>Valet parking - $25/night</li>
+                      <li>Public transportation nearby</li>
+                      <li>Car rental desk in lobby</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="room-details-services" role="tabpanel">
+              <div class="tab-content-wrapper">
+                <div class="row shadow p-4 rounded-4">
+                  <div class="col-md-4">
+                    <h6>Concierge</h6>
+                    <p>
+                      24/7 concierge service for reservations and
+                      recommendations
+                    </p>
+                  </div>
+                  <div class="col-md-4">
+                    <h6>Room Service</h6>
+                    <p>Available 6:00 AM - 11:00 PM daily</p>
+                  </div>
+                  <div class="col-md-4">
+                    <h6>Housekeeping</h6>
+                    <p>Daily housekeeping and turndown service</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="room-addons mb-4">
+          <h3 class="section-subtitle mb-4">Enhance Your Stay</h3>
+          <div class="row g-4">
+            <!-- 1 -->
+            <div class="col-lg-4 col-md-6">
+              <div class="transport-card transport-card bg-white rounded-4 shadow h-100 p-4">
+                <div class="d-flex flex-column align-items-center gap-3 mb-3">
+                  <div class="transport-icon-box d-flex align-items-center justify-content-center rounded-circle fs-3"
+                    style="height: 70px; width: 70px">
+                    <i class="bi bi-cup-hot"></i>
+                  </div>
+                  <div>
+                    <h5 class="fw-semibold text-dark mb-1 text-center">
+                      Breakfast Package
+                    </h5>
+                  </div>
+                </div>
+                <p class="text-secondary my-4 text-center">
+                  Start your day with our signature breakfast buffet featuring
+                  fresh local ingredients
+                </p>
+                <div class="d-flex justify-content-center gap-2">
+                  <h5 class="fw-bold" style="color: #2f5d50">
+                    +$35 per person
+                  </h5>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="col-lg-4 col-md-6">
+              <div class="transport-card transport-card bg-white rounded-4 shadow h-100 p-4">
+                <div class="d-flex flex-column align-items-center gap-3 mb-3">
+                  <div class="transport-icon-box d-flex align-items-center justify-content-center rounded-circle fs-3"
+                    style="height: 70px; width: 70px">
+                    <i class="bi bi-flower1"></i>
+                  </div>
+                  <div>
+                    <h5 class="fw-semibold text-dark mb-1 text-center">
+                      Spa Access
+                    </h5>
+                  </div>
+                </div>
+                <p class="text-secondary my-4 text-center">
+                  Enjoy unlimited access to our luxury spa facilities during
+                  your stay
+                </p>
+                <div class="d-flex justify-content-center gap-2">
+                  <h5 class="fw-bold" style="color: #2f5d50">+$75 per day</h5>
+                </div>
+              </div>
+            </div>
+            <!-- 3 -->
+            <div class="col-lg-4 col-md-6">
+              <div class="transport-card transport-card bg-white rounded-4 shadow h-100 p-4">
+                <div class="d-flex flex-column align-items-center gap-3 mb-3">
+                  <div class="transport-icon-box d-flex align-items-center justify-content-center rounded-circle fs-3"
+                    style="height: 70px; width: 70px">
+                    <i class="bi bi-airplane"></i>
+                  </div>
+                  <div>
+                    <h5 class="fw-semibold text-dark mb-1 text-center">
+                      Airport Transfer
+                    </h5>
+                  </div>
+                </div>
+                <p class="text-secondary my-4 text-center">
+                  Private luxury vehicle transfer to and from the airport
+                </p>
+                <div class="d-flex justify-content-center gap-2">
+                  <h5 class="fw-bold" style="color: #2f5d50">
+                    +$95 round trip
+                  </h5>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- banners -->
+        <div class="row mt-5">
+          <div class="col-12">
+            <div class="p-4 p-lg-5 text-white rounded-4 offer-banner" style="
+        background: linear-gradient(
+          135deg,
+          var(--accent-color),
+          color-mix(in srgb, var(--accent-color), black 20%)
+        );
+        color: var(--contrast-color);
+      ">
+              <div class="row align-items-center text-lg-start">
+
+                <!-- Left Side -->
+                <div class="col-lg-8 mb-4 mb-lg-0">
+                  <h3 class="fw-bold text-light">Ready to book your stay?</h3>
+                  <p class="mb-0" style="
+              color: color-mix(
+                in srgb,
+                var(--contrast-color),
+                transparent 20%
+              );
+            ">
+                    Experience luxury and comfort in our Deluxe Ocean View Suite. Book
+                    now and create unforgettable memories.
+                  </p>
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-lg-4 d-flex flex-column align-items-center align-items-lg-end">
+                  <div class="countdown d-flex flex-column align-items-center align-items-lg-end gap-2 mb-3">
+                    <h1 class="text-light fw-bold" style="font-family: var(--default-font)">
+                      $395
+                    </h1>
+                    <span class="period" style="
+                font-size: 16px;
+                color: color-mix(
+                  in srgb,
+                  var(--contrast-color),
+                  transparent 30%
+                );
+              ">per night</span>
+                  </div>
+                  <a href="#" class="btn fw-bold px-4 py-2" style="background: var(--accent-color); color: #fff;">
+                    Check Availability
+                  </a>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+    </section>
+    <!-- /Room Details Section -->
+
+    <footer id="footer" class="footer position-relative" style="background-color: #2f5d50">
+      <!-- Top -->
+      <div class="footer-top bg-secondary bg-opacity-10 pt-5 pb-4">
+        <div class="container">
+          <div class="row gy-4">
+            <!-- About -->
+            <div class="col-lg-4 col-md-6">
+              <a href="index.html" class="d-flex align-items-center mb-3 text-decoration-none">
+                <span class="h4 fw-bold text-white">Grandoria</span>
+              </a>
+              <div class="small text-light">
+                <p class="mb-1">A108 Adam Street</p>
+                <p class="mb-1">New York, NY 535022</p>
+                <p class="mt-3 mb-1">
+                  <strong>Phone:</strong>
+                  <a class="text-decoration-none text-light" href="tel:+155895548855">+1 5589 55488 55</a>
+                </p>
+                <p class="mb-0">
+                  <strong>Email:</strong>
+                  <a class="text-decoration-none text-light" href="mailto:info@example.com">info@example.com</a>
+                </p>
+              </div>
+            </div>
+
+            <!-- Useful Links -->
+            <div class="col-lg-2 col-md-3">
+              <h6 class="fw-semibold position-relative pb-2 mb-3 text-light">
+                Useful Links
+              </h6>
+              <ul class="list-unstyled small">
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Home</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">About us</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Services</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Terms of service</a>
+                </li>
+                <li>
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Privacy policy</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Our Services -->
+            <div class="col-lg-2 col-md-3">
+              <h6 class="fw-semibold position-relative pb-2 mb-3 text-light">
+                Our Services
+              </h6>
+              <ul class="list-unstyled small">
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Web Design</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Web Development</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Product Management</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Marketing</a>
+                </li>
+                <li>
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Graphic Design</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Extra Links -->
+            <div class="col-lg-2 col-md-3">
+              <h6 class="fw-semibold position-relative pb-2 mb-3 text-light">
+                Hic solutasetp
+              </h6>
+              <ul class="list-unstyled small">
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Molestiae accusamus iure</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Excepturi dignissimos</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Suscipit distinctio</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Dilecta</a>
+                </li>
+                <li>
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Sit quas consectetur</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Nobis Illum -->
+            <div class="col-lg-2 col-md-3">
+              <h6 class="fw-semibold position-relative pb-2 mb-4 text-light">
+                Nobis illum
+              </h6>
+              <ul class="list-unstyled small">
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Ipsam</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Laudantium dolorum</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Dinera</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Trodelas</a>
+                </li>
+                <li>
+                  <a href="#" class="text-light text-opacity-75 text-decoration-none">Flexo</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="copyright py-4 border-top border-light border-opacity-10">
+        <div
+          class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center">
+          <div class="d-flex flex-column align-items-center align-items-lg-start mb-3 mb-lg-0 fs-6">
+            <div class="smal text-light">
+              © Copyright <strong><span>MyWebsite</span></strong>. All Rights Reserved
+            </div>
+            <div class="credits small text-light">
+              Designed by
+              <a href="https://bootstrapmade.com/" class="text-decoration-none text-light">Faisal Ameen</a>
+            </div>
+          </div>
+
+          <div class="social-links order-first order-lg-last mb-3 mb-lg-0">
+            <a href="#"
+              class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10 me-2"
+              style="width: 36px; height: 36px; color: #2f5d50"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"
+              class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10 me-2"
+              style="width: 36px; height: 36px; color: #2f5d50"><i class="bi bi-facebook"></i></a>
+            <a href="#"
+              class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10 me-2"
+              style="width: 36px; height: 36px; color: #2f5d50"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="d-inline-flex align-items-center justify-content-center rounded bg-light bg-opacity-10"
+              style="width: 36px; height: 36px; color: #2f5d50"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="./assets/js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
